@@ -251,7 +251,7 @@ export default function Home() {
         </h1>
 
         <p className="mt-6 text-2xl italic text-[#d9772a]">
-          ELEVATE your cycling experience
+          ELEVATE THE BIKE
         </p>
 
         <div className="mt-10 flex justify-center gap-4">
