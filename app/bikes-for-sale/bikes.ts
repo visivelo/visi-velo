@@ -72,8 +72,8 @@ export const bikes: Bike[] = [
     price: 400,
     size: '13.5"',
     description:
-      "A 1998 Trek Singletrack 930 mountain bike with its fully original build.",
-    condition: "Fully original build",
+      "A 1998 Trek Singletrack 930 mountain bike",
+    condition: "Fully tuned and all parts in good condition, all bearings overhauled, new saddle andcables and housing",
     specifications: [
       "Fully original build",
       '13.5" frame',
