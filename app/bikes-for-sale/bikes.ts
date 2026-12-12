@@ -99,7 +99,7 @@ export const bikes: Bike[] = [
       "Complete original bicycle",
       "New Old Stock (NOS)",
       "Never ridden",
-      "Removed from original box in 2026",
+      "Removed from original box in 2026. includes original accessories, shock pump, and bicycle manual with bag etc.",
     ],
     images: [
       "/Images/Builds/45.JPG",
