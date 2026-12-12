@@ -17,10 +17,13 @@ export default function Home() {
 
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
 
-  // HOMEPAGE CAROUSEL PHOTOS: 1.JPG THROUGH 41.JPG
+  // BUILD ARCHIVE PHOTOS: 1.JPG THROUGH 44.JPG
+  // The version marker forces the browser and Next.js to fetch fresh images.
+  const imageVersion = "20261212";
+
   const images = Array.from(
-    { length: 41 },
-    (_, i) => `/Images/Builds/${i + 1}.JPG`
+    { length: 44 },
+    (_, i) => `/Images/Builds/${i + 1}.JPG?v=${imageVersion}`
   );
 
   const looped = [...images, ...images, ...images];
@@ -300,7 +303,7 @@ export default function Home() {
               >
                 <Image
                   src={src}
-                  alt={`viši velo bicycle build ${src.split("/").pop()}`}
+                  alt={`viši velo bicycle build ${src.split("/").pop()?.split("?")[0]}`}
                   fill
                   sizes="(max-width: 768px) 200px, 260px"
                   quality={65}
