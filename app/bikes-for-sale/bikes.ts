@@ -91,9 +91,9 @@ export const bikes: Bike[] = [
     name: "Trek Y22",
     year: "1996",
     price: 1200,
-    size: "Not specified",
+    size: '16.5"',
     description:
-      "A 1996 Trek Y22 New Old Stock (NOS) complete bicycle. Never ridden and brand new, this bike was removed from its original box in 2026. A rare opportunity to own an exceptionally preserved original example.",
+      "A 1996 Trek Y22 New Old Stock (NOS) complete bicycle. Never ridden and brand new, this bike was removed from its original box in 2026. A rare opportunity to own an exceptionally preserved original example of mountain bike history.",
     condition: "New Old Stock (NOS) - Never ridden",
     specifications: [
       "Complete original bicycle",
