@@ -91,21 +91,43 @@ export const bikes: Bike[] = [
     name: "Trek Y22",
     year: "1996",
     price: 1200,
-    size: '16.5"',
+    size: "Not specified",
     description:
-      "A 1996 Trek Y22 New Old Stock (NOS) complete bicycle. Never ridden and brand new, this bike was removed from its original box in 2026. A rare opportunity to own an exceptionally preserved original example of mountain bike history.",
+      "A 1996 Trek Y22 New Old Stock (NOS) complete bicycle. Never ridden and brand new, this bike was removed from its original box in 2026. A rare opportunity to own an exceptionally preserved original example.",
     condition: "New Old Stock (NOS) - Never ridden",
     specifications: [
       "Complete original bicycle",
       "New Old Stock (NOS)",
       "Never ridden",
-      "Removed from original box in 2026. includes original accessories, shock pump, and bicycle manual with bag etc.",
+      "Removed from original box in 2026",
     ],
     images: [
       "/Images/Builds/45.JPG",
       "/Images/Builds/46.JPG",
       "/Images/Builds/47.JPG",
       "/Images/Builds/48.JPG",
+    ],
+  },
+  {
+    id: "early-90s-sherpa-trail-dorado",
+    name: "Sherpa Trail Dorado MTB",
+    year: "Early 1990s",
+    price: 250,
+    size: '20"',
+    description:
+      "An early 1990s Sherpa Trail Dorado mountain bike with a 20-inch frame.",
+    condition: "Used",
+    specifications: [
+      "20-inch frame",
+      "Early 1990s mountain bike",
+    ],
+    images: [
+      "/Images/Builds/49.JPG",
+      "/Images/Builds/50.JPG",
+      "/Images/Builds/51.JPG",
+      "/Images/Builds/52.JPG",
+      "/Images/Builds/53.JPG",
+      "/Images/Builds/54.JPG",
     ],
   },
 ];
