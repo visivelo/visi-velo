@@ -17,13 +17,19 @@ export default function Home() {
 
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
 
-  // BUILD ARCHIVE PHOTOS: 1.JPG THROUGH 44.JPG
-  // The version marker forces the browser and Next.js to fetch fresh images.
-  const imageVersion = "20261212";
+  // BUILD ARCHIVE PHOTOS
+  // Includes 1-16, 24-30, and 36-44.
+  // Excludes 17-23, 31-35, and 45-48.
+  const imageVersion = "20261212b";
 
-  const images = Array.from(
-    { length: 44 },
-    (_, i) => `/Images/Builds/${i + 1}.JPG?v=${imageVersion}`
+  const imageNumbers = [
+    ...Array.from({ length: 16 }, (_, i) => i + 1),
+    ...Array.from({ length: 7 }, (_, i) => i + 24),
+    ...Array.from({ length: 9 }, (_, i) => i + 36),
+  ];
+
+  const images = imageNumbers.map(
+    (number) => `/Images/Builds/${number}.JPG?v=${imageVersion}`
   );
 
   const looped = [...images, ...images, ...images];
