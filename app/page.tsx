@@ -20,8 +20,6 @@ export default function Home() {
   // BUILD ARCHIVE PHOTOS
   // Includes 1-16, 24-30, and 36-44.
   // Excludes 17-23, 31-35, and 45-48.
-  const imageVersion = "20261212b";
-
   const imageNumbers = [
     ...Array.from({ length: 16 }, (_, i) => i + 1),
     ...Array.from({ length: 7 }, (_, i) => i + 24),
@@ -29,7 +27,7 @@ export default function Home() {
   ];
 
   const images = imageNumbers.map(
-    (number) => `/Images/Builds/${number}.JPG?v=${imageVersion}`
+    (number) => `/Images/Builds/${number}.JPG`
   );
 
   const looped = [...images, ...images, ...images];
@@ -309,7 +307,7 @@ export default function Home() {
               >
                 <Image
                   src={src}
-                  alt={`viši velo bicycle build ${src.split("/").pop()?.split("?")[0]}`}
+                  alt={`viši velo bicycle build ${src.split("/").pop()}`}
                   fill
                   sizes="(max-width: 768px) 200px, 260px"
                   quality={65}
