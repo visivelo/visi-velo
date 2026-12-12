@@ -24,7 +24,7 @@ export default function RootLayout({
               href="/"
               className="nav-logo tracking-[0.35em] uppercase text-sm"
             >
-              viši velo
+              Viši Velo
             </Link>
 
             {/* DESKTOP NAV */}
@@ -54,7 +54,7 @@ export default function RootLayout({
                 href="/visi-lore"
                 className="hover:text-[#d9772a] transition-colors"
               >
-                Visi Lore
+                Viši Lore
               </Link>
             </nav>
 
@@ -78,7 +78,7 @@ export default function RootLayout({
                 href="/visi-lore"
                 className="hover:text-[#d9772a] transition-colors"
               >
-                Lore
+                Viši Lore
               </Link>
             </nav>
 
