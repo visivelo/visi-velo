@@ -49,6 +49,13 @@ export default function RootLayout({
               >
                 Shop
               </Link>
+
+              <Link
+                href="/visi-lore"
+                className="hover:text-[#d9772a] transition-colors"
+              >
+                Visi Lore
+              </Link>
             </nav>
 
             {/* MOBILE NAV */}
@@ -65,6 +72,13 @@ export default function RootLayout({
                 className="hover:text-[#d9772a] transition-colors"
               >
                 Shop
+              </Link>
+
+              <Link
+                href="/visi-lore"
+                className="hover:text-[#d9772a] transition-colors"
+              >
+                Lore
               </Link>
             </nav>
 
