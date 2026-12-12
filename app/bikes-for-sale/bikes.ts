@@ -86,4 +86,26 @@ export const bikes: Bike[] = [
       "/Images/Builds/35.JPG",
     ],
   },
+  {
+    id: "1996-trek-y22",
+    name: "Trek Y22",
+    year: "1996",
+    price: 1200,
+    size: "Not specified",
+    description:
+      "A 1996 Trek Y22 New Old Stock (NOS) complete bicycle. Never ridden and brand new, this bike was removed from its original box in 2026. A rare opportunity to own an exceptionally preserved original example.",
+    condition: "New Old Stock (NOS) - Never ridden",
+    specifications: [
+      "Complete original bicycle",
+      "New Old Stock (NOS)",
+      "Never ridden",
+      "Removed from original box in 2026",
+    ],
+    images: [
+      "/Images/Builds/45.JPG",
+      "/Images/Builds/46.JPG",
+      "/Images/Builds/47.JPG",
+      "/Images/Builds/48.JPG",
+    ],
+  },
 ];
