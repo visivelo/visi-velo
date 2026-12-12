@@ -116,7 +116,7 @@ export const bikes: Bike[] = [
     size: '20"',
     description:
       "An early 1990s Sherpa Trail Dorado mountain bike with a 20-inch frame.",
-    condition: "Used",
+    condition: "Fully tuned and all parts in good condition, all bearings overhauled, new tires",
     specifications: [
       "20-inch frame",
       "Early 1990s mountain bike",
