@@ -13,7 +13,7 @@ export type Bike = {
 
 export const bikes: Bike[] = [
   {
-    id: "1996-specialized-stumpjumper-m2",
+    id: "1996-specialized-stumpjumper-m2 1X11 Rebuild",
     name: "Specialized Stumpjumper M2",
     year: "1996",
     price: 550,
@@ -73,7 +73,7 @@ export const bikes: Bike[] = [
     size: '13.5"',
     description:
       "A 1998 Trek Singletrack 930 mountain bike",
-    condition: "Fully tuned and all parts in good condition, all bearings overhauled, new saddle andcables and housing",
+    condition: "Fully tuned and amazing condition, all bearings overhauled, new saddle and new cables and housing",
     specifications: [
       "Fully original build",
       '13.5" frame',
