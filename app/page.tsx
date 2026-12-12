@@ -17,12 +17,11 @@ export default function Home() {
 
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
 
-  const images = [
-    ...Array.from({ length: 16 }, (_, i) => `/Images/Builds/${i + 1}.JPG`),
-    ...[25, 26, 27, 28, 29, 36, 38, 39, 40, 41, 42, 43, 44].map(
-      (n) => `/Images/Builds/${n}.JPG`
-    ),
-  ];
+  // HOMEPAGE CAROUSEL PHOTOS: 1.JPG THROUGH 41.JPG
+  const images = Array.from(
+    { length: 41 },
+    (_, i) => `/Images/Builds/${i + 1}.JPG`
+  );
 
   const looped = [...images, ...images, ...images];
 
